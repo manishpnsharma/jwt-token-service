@@ -11,8 +11,8 @@
     <groupId>com.manish.jwt</groupId>
     <artifactId>jwt-token</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>jwt-toeken</name>
-    <description>jwt toeken project for Spring Boot</description>
+    <name>jwt-token</name>
+    <description>jwt token project for Spring Boot</description>
     <url/>
     <licenses>
         <license/>
