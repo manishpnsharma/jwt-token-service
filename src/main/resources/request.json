@@ -1,0 +1,26 @@
+"step1 ": "signup",
+Post Method : localhost:8585/auth/signup
+request Body
+{
+"userName": "manish",
+"email": "test@gmail.com",
+"password": "test",
+"roles": [
+"user"
+]
+}
+================================
+
+"step 2 ":
+Post Method : "localhost:8585/auth/login",
+Request Body
+{
+"userName": "manish",
+"password": "test"
+}
+================================
+"step 3 ":
+get Method :"localhost:8585/user/displayuser",
+and pass token
+
+
