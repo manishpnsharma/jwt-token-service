@@ -1,0 +1,22 @@
+CREATE TABLE `my_schema`.`users` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(30) NOT NULL,
+  `email` VARCHAR(45) NOT NULL,
+  `password` VARCHAR(150) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `name_UNIQUE` (`name` ASC),
+  UNIQUE INDEX `email_UNIQUE` (`email` ASC));
+
+
+CREATE TABLE `my_schema`.`role` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(45) NULL,
+  PRIMARY KEY (`id`));
+
+
+CREATE TABLE `my_schema`.`user_role` (
+  `user_id` INT NOT NULL,
+  `role_id` INT NOT NULL);
+
+  insert into `my_schema`.`user_role` (name) values ("ROLE_ADMIN");
+  insert into `my_schema`.`user_role` (name) values ("ROLE_USER");
